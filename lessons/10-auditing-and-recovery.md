@@ -24,4 +24,4 @@ It supplies evidence. Use a separately tested recovery procedure for lost record
 
 </details>
 
-[Previous](09.md) · [Next lesson](11.md)
+[Previous](09-queries-and-reconciliation.md) · [Next lesson](11-solution-deployment.md)

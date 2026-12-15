@@ -24,4 +24,4 @@ Updating the decision later should not repeat the initial event. A separate corr
 
 </details>
 
-[Previous](07.md) · [Next lesson](09.md)
+[Previous](07-security-roles-and-permissions.md) · [Next lesson](09-queries-and-reconciliation.md)

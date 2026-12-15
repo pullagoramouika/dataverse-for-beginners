@@ -24,4 +24,4 @@ It becomes part of custom schema names used in integrations.
 
 </details>
 
-[Next lesson](02.md)
+[Next lesson](02-tables-and-column-types.md)

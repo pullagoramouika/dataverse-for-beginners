@@ -24,4 +24,4 @@ A historical quote can differ from the current catalogue price.
 
 </details>
 
-[Previous](01.md) · [Next lesson](03.md)
+[Previous](01-environments-and-solutions.md) · [Next lesson](03-relationships-and-lookups.md)

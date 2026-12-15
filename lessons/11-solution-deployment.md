@@ -24,4 +24,4 @@ Preserve source versions and data backups. Test a recovery path before release b
 
 </details>
 
-[Previous](10.md) · [Next lesson](12.md)
+[Previous](10-auditing-and-recovery.md) · [Next lesson](12-capstone-training-desk.md)

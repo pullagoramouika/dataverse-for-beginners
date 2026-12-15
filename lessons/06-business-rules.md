@@ -24,4 +24,4 @@ Design server-side validation and test each write path independently. A form-onl
 
 </details>
 
-[Previous](05.md) · [Next lesson](07.md)
+[Previous](05-model-driven-apps-and-views.md) · [Next lesson](07-security-roles-and-permissions.md)

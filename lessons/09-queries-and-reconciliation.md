@@ -24,4 +24,4 @@ Check pagination, compare source keys with returned keys and reconcile totals by
 
 </details>
 
-[Previous](08.md) · [Next lesson](10.md)
+[Previous](08-power-automate-integration.md) · [Next lesson](10-auditing-and-recovery.md)

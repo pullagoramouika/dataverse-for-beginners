@@ -14,27 +14,27 @@ Use a practice environment with Dataverse, maker access and permission to create
 
 ## Foundations
 
-- [ ] [1. Environments and solutions](lessons/01.md)
-- [ ] [2. Tables and column types](lessons/02.md)
-- [ ] [3. Relationships and lookups](lessons/03.md)
+- [ ] [1. Environments and solutions](lessons/01-environments-and-solutions.md)
+- [ ] [2. Tables and column types](lessons/02-tables-and-column-types.md)
+- [ ] [3. Relationships and lookups](lessons/03-relationships-and-lookups.md)
 
 ## Intermediate
 
-- [ ] [4. Alternate keys and migration](lessons/04.md)
-- [ ] [5. Model-driven app and views](lessons/05.md)
-- [ ] [6. Business rules](lessons/06.md)
+- [ ] [4. Alternate keys and migration](lessons/04-alternate-keys-and-migration.md)
+- [ ] [5. Model-driven app and views](lessons/05-model-driven-apps-and-views.md)
+- [ ] [6. Business rules](lessons/06-business-rules.md)
 
 ## Advanced
 
-- [ ] [7. Reviewer decisions and access](lessons/07.md)
-- [ ] [8. Power Automate integration](lessons/08.md)
-- [ ] [9. Queries and reconciliation](lessons/09.md)
+- [ ] [7. Reviewer decisions and access](lessons/07-security-roles-and-permissions.md)
+- [ ] [8. Power Automate integration](lessons/08-power-automate-integration.md)
+- [ ] [9. Queries and reconciliation](lessons/09-queries-and-reconciliation.md)
 
 ## Expert
 
-- [ ] [10. Auditing and recovery](lessons/10.md)
-- [ ] [11. Solution deployment](lessons/11.md)
-- [ ] [12. Capstone training desk](lessons/12.md)
+- [ ] [10. Auditing and recovery](lessons/10-auditing-and-recovery.md)
+- [ ] [11. Solution deployment](lessons/11-solution-deployment.md)
+- [ ] [12. Capstone training desk](lessons/12-capstone-training-desk.md)
 
 ## Further reading
 

@@ -24,4 +24,4 @@ No. A role determines access. A filter only narrows the displayed records.
 
 </details>
 
-[Previous](04.md) · [Next lesson](06.md)
+[Previous](04-alternate-keys-and-migration.md) · [Next lesson](06-business-rules.md)

@@ -24,4 +24,4 @@ Use an upsert with a stable key and verify the resulting values. A unique key al
 
 </details>
 
-[Previous](03.md) · [Next lesson](05.md)
+[Previous](03-relationships-and-lookups.md) · [Next lesson](05-model-driven-apps-and-views.md)

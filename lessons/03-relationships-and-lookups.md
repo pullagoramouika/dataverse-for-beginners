@@ -24,4 +24,4 @@ A reference keeps identity stable when the title changes and avoids inconsistent
 
 </details>
 
-[Previous](02.md) · [Next lesson](04.md)
+[Previous](02-tables-and-column-types.md) · [Next lesson](04-alternate-keys-and-migration.md)

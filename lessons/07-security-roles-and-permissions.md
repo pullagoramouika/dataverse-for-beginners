@@ -24,4 +24,4 @@ Hidden navigation can obscure an entry point while the underlying record remains
 
 </details>
 
-[Previous](06.md) · [Next lesson](08.md)
+[Previous](06-business-rules.md) · [Next lesson](08-power-automate-integration.md)
